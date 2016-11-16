@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 Documentation will migrate here when it gets too long for the [Readme](../blob/master/README.md)
 =======
@@ -11,3 +12,7 @@ Welcome to the flexmark-java2 wiki!
 Welcome to the MissingInActions wiki!
 >>>>>>> Initial Home page
 >>>>>>> Initial Home page
+=======
+
+Documentation will migrate here when it gets too long for the [Readme](../blob/master/README.md)
+>>>>>>> wiki
