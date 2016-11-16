@@ -19,6 +19,6 @@ Documentation will migrate here when it gets too long for the [Readme](../blob/m
 >>>>>>> wiki
 =======
 
-![Mia Dupe For Clipboard Carets](https://github.com/vsch/MissingInActions2/raw/master/assets/images/noload/MiaDupeForClipboardCarets.gif) 
+![Mia Dupe For Clipboard Carets](https://github.com/vsch/MissingInActions2/raw/master/assets/images/noload/MiaDupeForClipboardCarets.gif)
 
 >>>>>>> prep for release 0.8.0
