@@ -45,6 +45,9 @@ the order and the result is `myDefaultValue`.
 Supports: **camelCase**, **PascalCase**, **snake_case**, **SCREAMING_SNAKE_CASE**,
 **dash-case**, **dot.case**, **slash/case**
 
+Default prefixes: `my`, `our`, `is`, `get`, `set` to allow pasting over member fields, static
+fields, getters and setters.
+
 ![Mia Smart Paste Multi Caret](raw/master/assets/images/noload/MiaSmartPasteMultiCaret.gif)
 
 ### Caret Search/Spawn
