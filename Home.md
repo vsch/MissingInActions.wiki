@@ -31,7 +31,7 @@ line when selecting or pasting full lines.
 **Choose** whether you want to **paste full line** selections: **above** or **below** the
 current line regardless of the caret's column.
 
-![Missing In Actions](raw/master/assets/images/noload/MissingInActions.gif)
+![Missing In Actions](../raw/master/assets/images/noload/MissingInActions.gif)
 
 ### Smart Paste
 
@@ -48,7 +48,7 @@ Supports: **camelCase**, **PascalCase**, **snake_case**, **SCREAMING_SNAKE_CASE*
 Default prefixes: `my`, `our`, `is`, `get`, `set` to allow pasting over member fields, static
 fields, getters and setters.
 
-![Mia Smart Paste Multi Caret](raw/master/assets/images/noload/MiaSmartPasteMultiCaret.gif)
+![Mia Smart Paste Multi Caret](../raw/master/assets/images/noload/MiaSmartPasteMultiCaret.gif)
 
 ### Caret Search/Spawn
 
@@ -87,7 +87,7 @@ use because you cannot distinguish the search start from match found carets.
 You can customize the colors used for highlighted words in settings/preferences depending on
 your OS, under Tools > Missing In Actions in the Extras tab:
 
-![Tools Settings Extras](raw/master/assets/images/ToolsSettings_CaretAttributes.png)
+![Tools Settings Extras](../raw/master/assets/images/ToolsSettings_CaretAttributes.png)
 
 In the examples below start position carets are in ![Word_RED](wiki/img/Word_RED.png) and
 matched position in ![Word_BLUE](wiki/img/Word_BLUE.png), while normal mode carets are **BLACK**
@@ -97,7 +97,7 @@ Starting with these carets:
 
 ![Caret_search](wiki/img/Caret_search.png)
 
-Use the search forward button ![Forward Search](raw/master/resources/icons/Forward_search.png)
+Use the search forward button ![Forward Search](../raw/master/resources/icons/Forward_search.png)
 to get:
 
 ![Caret_search_1](wiki/img/Caret_search_1.png)
@@ -107,7 +107,7 @@ Or start with these carets:
 ![Caret_search_2](wiki/img/Caret_search_2.png)
 
 And use the search backwards button
-![Backward Search](raw/master/resources/icons/Backward_search.png)
+![Backward Search](../raw/master/resources/icons/Backward_search.png)
 
 To get the unexciting:
 
@@ -120,7 +120,7 @@ interesting result:
 
 As you can see the "matched" carets are now at the end of the last `caret` word on each line.
 You can start typing or invoke a non-movement action to keep the matched carets or click the
-![Accept Search](raw/master/resources/icons/Accept_search.png) button to get the same effect
+![Accept Search](../raw/master/resources/icons/Accept_search.png) button to get the same effect
 without invoking any actions:
 
 ![Caret_search_5](wiki/img/Caret_search_5.png)
@@ -131,10 +131,10 @@ This means that the search will look for `caret` that also does not end on a wor
 
 You can also modify the search criteria and search direction through the `Search Carets Options`
 action or the toolbar button
-![Icons Search Options](raw/master/resources/icons/Search_options.png) to open a dialog which
+![Icons Search Options](../raw/master/resources/icons/Search_options.png) to open a dialog which
 has a preview of the carets and text from the file and shows results of changes you make.
 
-![Caret Search Options](raw/master/assets/images/CaretSearch_Options.png)
+![Caret Search Options](../raw/master/assets/images/CaretSearch_Options.png)
 
 ### Enhanced Paste from History
 
@@ -150,9 +150,13 @@ has a preview of the carets and text from the file and shows results of changes 
 * **duplicate line/block for each caret** in the clipboard content for multiple caret selections
   and paste content into each selection
 
+* **splice** individual entries into delimited list, optionally quoting each entry. Useful in
+  JavaScript for converting multi-caret copied property names into a quoted property name array
+  list.
+
 * see caret information stored on the clipboard for each content entry
 
-![Paste From History Details](raw/master/assets/images/PasteFromHistory_Details.png)
+![Paste From History Details](../raw/master/assets/images/PasteFromHistory_Details.png)
 
 ### Line Isolation mode
 
@@ -161,14 +165,14 @@ to the wrong text. Since both of these blocks of code look the same it is very e
 modifying the copy, then scroll to another place in the code for reference or to gather more
 code only to return to the original part of the code and start applying modifications.
 
-Use ![Add Isolated Lines](raw/master/resources/icons/Add_isolated_lines.png) button on the
+Use ![Add Isolated Lines](../raw/master/resources/icons/Add_isolated_lines.png) button on the
 copied text so that it stands out from the rest of the file. You can always add to isolated
 lines using the same button or remove some isolated lines by using
-![Remove Isolated Lines](raw/master/resources/icons/Remove_isolated_lines.png) or temporarily
+![Remove Isolated Lines](../raw/master/resources/icons/Remove_isolated_lines.png) or temporarily
 toggle this mode without loosing isolated line information using
-![](raw/master/resources/icons/Toggle_isolated_mode.png)
+![](../raw/master/resources/icons/Toggle_isolated_mode.png)
 
-![Isolated Lines](raw/master/assets/images/Isolated_Lines.png)
+![Isolated Lines](../raw/master/assets/images/Isolated_Lines.png)
 
 ### Highlight Words
 
@@ -185,15 +189,15 @@ To see which constants are not part of the `BOUNDARY_FLAGS` constant, select the
 
 ![Highlight_word_1](wiki/img/Highlight_word_1.png)
 
-and click ![](raw/master/resources/icons/Add_word_highlight.png) to have them light up in all
+and click ![](../raw/master/resources/icons/Add_word_highlight.png) to have them light up in all
 files and projects.
 
 ![Highlight_word_2](wiki/img/Highlight_word_2.png)
 
 You can also use the highlighted words to keep
-![Keep Word Highlighted Carets](raw/master/resources/icons/Keep_word_highlighted_carets.png)
+![Keep Word Highlighted Carets](../raw/master/resources/icons/Keep_word_highlighted_carets.png)
 carets whose selection is a highlighted word or to remove
-![Remove Word Highlighted Carets](raw/master/resources/icons/Remove_word_highlighted_carets.png)
+![Remove Word Highlighted Carets](../raw/master/resources/icons/Remove_word_highlighted_carets.png)
 carets whose selection is a highlighted word. These actions allow you to quickly adjust your
 multi-caret selection for copying or editing:
 
@@ -202,13 +206,13 @@ Select all identifiers:
 ![Highlight_word_3](wiki/img/Highlight_word_3.png)
 
 Remove
-![Remove Word Highlighted Carets](raw/master/resources/icons/Remove_word_highlighted_carets.png)
+![Remove Word Highlighted Carets](../raw/master/resources/icons/Remove_word_highlighted_carets.png)
 ones that select highlighted word to get the difference:
 
 ![Highlight_word_4](wiki/img/Highlight_word_4.png)
 
 Or keep
-![Keep Word Highlighted Carets](raw/master/resources/icons/Keep_word_highlighted_carets.png)
+![Keep Word Highlighted Carets](../raw/master/resources/icons/Keep_word_highlighted_carets.png)
 ones that select highlighted word to get the intersection:
 
 ![Highlight_word_5](wiki/img/Highlight_word_5.png)
@@ -216,7 +220,7 @@ ones that select highlighted word to get the intersection:
 You can customize the colors used for highlighted words in settings/preferences depending on
 your OS, under Tools > Missing In Actions in the Extras tab:
 
-![Tools Settings Extras](raw/master/assets/images/ToolsSettings_WordHighlights.png)
+![Tools Settings Extras](../raw/master/assets/images/ToolsSettings_WordHighlights.png)
 
 When the number of highlighted words exceeds the defined colors, all older words will be
 highlighted by cycling through the last row of colors.
