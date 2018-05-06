@@ -20,6 +20,7 @@ distractions and keystrokes.
 - [Caret Search/Spawn](#caret-searchspawn)
 - [Enhanced Paste from History](#enhanced-paste-from-history)
 - [Line Isolation mode](#line-isolation-mode)
+- [Batch Search/Replace Toolwindow](#batch-searchreplace-toolwindow)
 - [Highlight Words](#highlight-words)
 
 
@@ -174,6 +175,51 @@ toggle this mode without loosing isolated line information using
 
 ![Isolated Lines](../raw/master/assets/images/Isolated_Lines.png)
 
+### Batch Search/Replace Toolwindow
+
+Sometimes you need to replace more than just one string and in many files. For this the batch
+search/replace tool window can help.
+
+![Batch_Replace.png](../raw/master/assets/images/Batch_Replace.png)
+
+Each line in the `Search` text pane is will be used as search text, each corresponding line in
+the replace pane will be used as its replacement.
+
+The options pane holds options for the search string. Each option is a character, invalid
+characters are ignored:
+
+* `c` - case sensitive search
+* `i` - case insensitive search
+* `w` - word (begin/end word boundary, same as `be`)
+* `b` - beginning of word boundary
+* `e` - end of word boundary
+
+Each found search string will highlight the word in the editor according to its position in the
+search pane using the [Highlight Words](#highlight-words) color gradients. String which have no
+match in the current file will show up as `IGNORED` which is usually shown as faint text.
+
+:warning: Bulk Search/Replace tool window disables the [Highlight Words](#highlight-words)
+feature while it is active. To show highlight words instead of the bulk search string
+highlights, hide the tool window by clicking on its tab.
+
+You can define presets which store the options and text for bulk search replace and associate it
+with a name. This allows having change sets which are to be applied in different contexts.
+
+Entering a preset name and clicking `Save` will save the current settings under the preset name.
+If the preset already exists it will be overwritten, if it does not it will be created.
+
+#### Managing Presets
+
+![Batch_Replace_Manage.png](../raw/master/assets/images/Batch_Replace_Manage.png)
+
+Import/Export of presets and current settings is done via the `Manage...` drop down. XML format
+stores all settings. JSON only the preset name and associated search/replace texts. The JSON
+format is easier to create from scratch while XML is more useful as a persistence format.
+
+`Delete` will delete the currently selected preset name from the list.
+
+`Clear All` will delete all presets, clear all text panes.
+
 ### Highlight Words
 
 Use it to highlight range of text in all files, across all projects in the current IDE session.
@@ -228,7 +274,7 @@ highlighted by cycling through the last row of colors.
 :information_source: For light schemes it is best to vary the saturation keeping brightness at
 100%, while for dark schemes it is best to vary the brightness keeping saturation constant.
 
-![Highlight_word_6](wiki/img/Highlight_word_6.png)
+![Highlight_word_6](img/Highlight_word_6.png)
 
 You can also select a single Hue by setting the Hue Steps to 1. In which case all highlights
 will use the single hue and as many saturation and brightness permutations as you select.
