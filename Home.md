@@ -227,6 +227,8 @@ Handy when you have a set of identifiers in one list and want to validate that a
 in another part of the code or to see which of these are missing. A good example is an enum or a
 set of constants and their use in a switch statement in Java.
 
+
+
 Here is an example in one file but highlights work across all files;
 
 ![Highlight_word](wiki/img/Highlight_word.png)
