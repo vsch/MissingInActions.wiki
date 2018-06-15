@@ -2,7 +2,7 @@
 ================================================================================================================================================================================================
 
 **You can download it on the [JetBrains plugin page].** or
-[Download Latest 1.1.6 from this repo]
+[Download Latest 1.5.0 from this repo]
 
 IntelliJ development tools are the best of breed when it comes to language support, refactoring
 and the rest of intelligent language features but I find they suffer in their text editing
@@ -20,7 +20,7 @@ distractions and keystrokes.
 - [Caret Search/Spawn](#caret-searchspawn)
 - [Enhanced Paste from History](#enhanced-paste-from-history)
 - [Line Isolation mode](#line-isolation-mode)
-- [Batch Search/Replace Toolwindow](#batch-searchreplace-toolwindow)
+- [Batch Search/Replace Tool Window](#batch-searchreplace-tool-window)
 - [Highlight Words](#highlight-words)
 
 
@@ -175,10 +175,18 @@ toggle this mode without loosing isolated line information using
 
 ![Isolated Lines](../raw/master/assets/images/Isolated_Lines.png)
 
-### Batch Search/Replace Toolwindow
+### Batch Search/Replace Tool Window
 
-Sometimes you need to replace more than just one string and in many files. For this the batch
-search/replace tool window can help.
+Sometimes you need to replace more than just one string across many files. For this the batch
+search/replace tool window can help. It makes changes on one file at a time but with any number
+of search/replace string combinations.
+
+This feature was created to help with major name refactoring on a project with changes needed to
+MySQL database, Scala/Play/Slick middleware and React JavaScript front end. The renaming
+affected 130+ "names" across 70+ tables and 300+ files. In most cases the name changes needed to
+be analyzed before making the decision whether the change applied. Having a multi-string list
+with location highlights in files made the effort manageable and verifiable, allowing
+completion in about two weeks.
 
 ![Batch_Replace.png](../raw/master/assets/images/Batch_Replace.png)
 
@@ -193,20 +201,60 @@ characters are ignored:
 * `w` - word (begin/end word boundary, same as `be`)
 * `b` - beginning of word boundary
 * `e` - end of word boundary
+* `-` - when in the first column will disable search/replace pair from being used
+* `#` - start of comment, all text following it is ignored
 
-Each found search string will highlight the word in the editor according to its position in the
-search pane using the [Highlight Words](#highlight-words) color gradients. String which have no
-match in the current file will show up as `IGNORED` which is usually shown as faint text.
+If highlighting text panels is enabled, each found search string will highlight the word in the
+editor according to its position in the search panel using the
+[Highlight Words](#highlight-words) color gradients. Strings which have no match in the current
+file will show up as `IGNORED` which is usually shown as faint text.
 
 :warning: Bulk Search/Replace tool window disables the [Highlight Words](#highlight-words)
 feature while it is active. To show highlight words instead of the bulk search string
 highlights, hide the tool window by clicking on its tab.
 
 You can define presets which store the options and text for bulk search replace and associate it
-with a name. This allows having change sets which are to be applied in different contexts.
+with a name. This allows having change sets which can be applied in different contexts.
 
 Entering a preset name and clicking `Save` will save the current settings under the preset name.
-If the preset already exists it will be overwritten, if it does not it will be created.
+If the preset already exists it will be overwritten, if it does not it will be created. See
+[Managing Presets](#managing-presets).
+
+#### Panel Toolbar Buttons
+
+![Toolbar_buttons](img/Toolbar_buttons.png)
+
+* ![Toolbar_button_sort_up](img/Toolbar_button_sort_up.png) - sort lines ascending, sorts all three
+  text panes based on the strings in the pane for which the sort button was clicked. Case
+  sensitivity of the sort is selected by the current state of the `Case` checkbox.
+
+* ![Toolbar_button_sort_down](img/Toolbar_button_sort_down.png) - sort lines descending, sorts all
+  three text panes based on the strings in the pane for which the sort button was clicked. Case
+  sensitivity of the sort is selected by the current state of the `Case` checkbox.
+
+* ![Toolbar_button_tandem_edit_off](img/Toolbar_button_tandem_edit_off.png) /
+  ![Toolbar_button_tandem_edit_on](img/Toolbar_button_tandem_edit_on.png) - toggle tandem edit
+  mode. When locked, insert/delete line operations in any of the text panels apply to the other
+  two panels. When on also adds a visible border around text panels as an indicator that all
+  three panels will be affected.
+
+* ![Toolbar_button_copy_regex](img/Toolbar_button_copy_regex.png) - copy regex representing the
+  search strings to the clipboard. Easy way to search for all strings across files using IDE
+  search in files functionality.
+
+* `Paste` - if the clipboard contains two multi-caret entries uses the current clipboard as the
+  replacement strings and the one previous to it as search strings. Used when you have search
+  and replace strings on the same line, such as in a table or a list. Use case:
+  1. select search text strings using multi-caret mode and copy to clipboard,
+  2. select replacement text using multi-caret mode and copy to clipboard.
+  3. Hit `Paste` to transfer them to the search and replace panels.
+
+* ![Toolbar_button_show_highlights](img/Toolbar_button_show_highlights.png) - toggle
+  highlighting search/replace/options panel text lines. Only lines whose search string is found
+  in the file will be highlighted with those that are not found displayed as "unused variable"
+  color. A quick way to tell if anything in the current file matches.
+
+* `Swap` - swap search and replace panel contents.
 
 #### Managing Presets
 
@@ -225,9 +273,9 @@ format is easier to create from scratch while XML is more useful as a persistenc
 Use it to highlight range of text in all files, across all projects in the current IDE session.
 Handy when you have a set of identifiers in one list and want to validate that all are present
 in another part of the code or to see which of these are missing. A good example is an enum or a
-set of constants and their use in a switch statement in Java.
-
-
+set of constants and their use in a switch statement in Java. Unlike language specific
+functionality uses only text matching and does not require syntactically correct code or
+language awareness.
 
 Here is an example in one file but highlights work across all files;
 
@@ -287,6 +335,6 @@ then previously highlighted word example will look like this:
 
 ![Highlight_word_8](wiki/img/Highlight_word_8.png)
 
-[Download Latest 1.1.6 from this repo]: ../blob/master/dist/MissingInActions.1.1.6.zip
+[Download Latest 1.5.0 from this repo]: ../blob/master/dist/MissingInActions.1.5.0.zip
 [JetBrains plugin page]: https://plugins.jetbrains.com/plugin?pr=&pluginId=9257
 
