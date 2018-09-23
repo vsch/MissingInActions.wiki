@@ -336,5 +336,5 @@ then previously highlighted word example will look like this:
 ![Highlight_word_8](wiki/img/Highlight_word_8.png)
 
 [Download Latest 1.5.0 from this repo]: ../blob/master/dist/MissingInActions.1.5.0.zip
-[JetBrains plugin page]: https://plugins.jetbrains.com/plugin?pr=&pluginId=9257
+[JetBrains plugin page]: https://plugins.jetbrains.com/plugin/9257-missing-in-actions
 
