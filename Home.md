@@ -2,7 +2,7 @@
 ================================================================================================================================================================================================
 
 **You can download it on the [JetBrains plugin page].** or
-[Download Latest from this repo]
+[Download Latest 1.6.18 from this repo]
 
 IntelliJ development tools are the best of breed when it comes to language support, refactoring
 and the rest of intelligent language features but I find they suffer in their text editing
@@ -335,6 +335,6 @@ then previously highlighted word example will look like this:
 
 ![Highlight_word_8](img/Highlight_word_8.png)
 
-[Download Latest from this repo]: ../blob/master/dist/MissingInActions.1.6.18.zip
+[Download Latest 1.6.18 from this repo]: ../blob/master/dist/MissingInActions.1.6.18.zip
 [JetBrains plugin page]: https://plugins.jetbrains.com/plugin/9257-missing-in-actions
 
