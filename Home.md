@@ -2,7 +2,7 @@
 ================================================================================================================================================================================================
 
 **You can download it on the [JetBrains plugin page].** or
-[Download Latest 1.5.0 from this repo]
+[Download Latest from this repo]
 
 IntelliJ development tools are the best of breed when it comes to language support, refactoring
 and the rest of intelligent language features but I find they suffer in their text editing
@@ -90,41 +90,41 @@ your OS, under Tools > Missing In Actions in the Extras tab:
 
 ![Tools Settings Extras](../raw/master/assets/images/ToolsSettings_CaretAttributes.png)
 
-In the examples below start position carets are in ![Word_RED](wiki/img/Word_RED.png) and
-matched position in ![Word_BLUE](wiki/img/Word_BLUE.png), while normal mode carets are **BLACK**
+In the examples below start position carets are in ![Word_RED](img/Word_RED.png) and
+matched position in ![Word_BLUE](img/Word_BLUE.png), while normal mode carets are **BLACK**
 with the primary caret being thicker.
 
 Starting with these carets:
 
-![Caret_search](wiki/img/Caret_search.png)
+![Caret_search](img/Caret_search.png)
 
 Use the search forward button ![Forward Search](../raw/master/resources/icons/Forward_search.png)
 to get:
 
-![Caret_search_1](wiki/img/Caret_search_1.png)
+![Caret_search_1](img/Caret_search_1.png)
 
 Or start with these carets:
 
-![Caret_search_2](wiki/img/Caret_search_2.png)
+![Caret_search_2](img/Caret_search_2.png)
 
 And use the search backwards button
 ![Backward Search](../raw/master/resources/icons/Backward_search.png)
 
 To get the unexciting:
 
-![Caret_search_3](wiki/img/Caret_search_3.png)
+![Caret_search_3](img/Caret_search_3.png)
 
 But then use the move caret to end of line key to move the start of search and get a more
 interesting result:
 
-![Caret_search_4](wiki/img/Caret_search_4.png)
+![Caret_search_4](img/Caret_search_4.png)
 
 As you can see the "matched" carets are now at the end of the last `caret` word on each line.
 You can start typing or invoke a non-movement action to keep the matched carets or click the
 ![Accept Search](../raw/master/resources/icons/Accept_search.png) button to get the same effect
 without invoking any actions:
 
-![Caret_search_5](wiki/img/Caret_search_5.png)
+![Caret_search_5](img/Caret_search_5.png)
 
 The reason all carets move to the end of the word `caret` is because the primary caret when the
 search backward actions was invoked was preceeded by `caret` but was not at on a word boundary.
@@ -279,16 +279,16 @@ language awareness.
 
 Here is an example in one file but highlights work across all files;
 
-![Highlight_word](wiki/img/Highlight_word.png)
+![Highlight_word](img/Highlight_word.png)
 
 To see which constants are not part of the `BOUNDARY_FLAGS` constant, select them:
 
-![Highlight_word_1](wiki/img/Highlight_word_1.png)
+![Highlight_word_1](img/Highlight_word_1.png)
 
 and click ![](../raw/master/resources/icons/Add_word_highlight.png) to have them light up in all
 files and projects.
 
-![Highlight_word_2](wiki/img/Highlight_word_2.png)
+![Highlight_word_2](img/Highlight_word_2.png)
 
 You can also use the highlighted words to keep
 ![Keep Word Highlighted Carets](../raw/master/resources/icons/Keep_word_highlighted_carets.png)
@@ -299,19 +299,19 @@ multi-caret selection for copying or editing:
 
 Select all identifiers:
 
-![Highlight_word_3](wiki/img/Highlight_word_3.png)
+![Highlight_word_3](img/Highlight_word_3.png)
 
 Remove
 ![Remove Word Highlighted Carets](../raw/master/resources/icons/Remove_word_highlighted_carets.png)
 ones that select highlighted word to get the difference:
 
-![Highlight_word_4](wiki/img/Highlight_word_4.png)
+![Highlight_word_4](img/Highlight_word_4.png)
 
 Or keep
 ![Keep Word Highlighted Carets](../raw/master/resources/icons/Keep_word_highlighted_carets.png)
 ones that select highlighted word to get the intersection:
 
-![Highlight_word_5](wiki/img/Highlight_word_5.png)
+![Highlight_word_5](img/Highlight_word_5.png)
 
 You can customize the colors used for highlighted words in settings/preferences depending on
 your OS, under Tools > Missing In Actions in the Extras tab:
@@ -329,12 +329,12 @@ highlighted by cycling through the last row of colors.
 You can also select a single Hue by setting the Hue Steps to 1. In which case all highlights
 will use the single hue and as many saturation and brightness permutations as you select.
 
-![Highlight_word_7](wiki/img/Highlight_word_7.png)
+![Highlight_word_7](img/Highlight_word_7.png)
 
 then previously highlighted word example will look like this:
 
-![Highlight_word_8](wiki/img/Highlight_word_8.png)
+![Highlight_word_8](img/Highlight_word_8.png)
 
-[Download Latest 1.5.0 from this repo]: ../blob/master/dist/MissingInActions.1.5.0.zip
+[Download Latest from this repo]: ../blob/master/dist/MissingInActions.1.6.18.zip
 [JetBrains plugin page]: https://plugins.jetbrains.com/plugin/9257-missing-in-actions
 
