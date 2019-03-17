@@ -15,6 +15,7 @@ distractions and keystrokes.
 
 [TOC]: # " "
 
+- [Multi-Caret Clipboard Content](#multi-caret-clipboard-content)
 - [Auto Line Selections](#auto-line-selections)
 - [Smart Paste](#smart-paste)
 - [Caret Search/Spawn](#caret-searchspawn)
@@ -23,6 +24,11 @@ distractions and keystrokes.
 - [Batch Search/Replace Tool Window](#batch-searchreplace-tool-window)
 - [Highlight Words](#highlight-words)
 
+
+### Multi-Caret Clipboard Content
+
+Multi-caret clipboard content is shared between IDE instances so you can copy in one IDE and
+paste with caret information intact in another IDE. 
 
 ### Auto Line Selections
 
