@@ -1,5 +1,5 @@
-<img src="https://github.com/vsch/MissingInActions/raw/master/resources/icons/Mia_logo@2x.png" height="32" width="54" border="0" align="absmiddle" style="padding-bottom:5px">Missing In Actions
-================================================================================================================================================================================================
+<img src="https://github.com/vsch/MissingInActions/raw/master/resources/icons/png/Mia_logo@2x.png" height="32" width="54" border="0" align="absmiddle" style="padding-bottom:5px">Missing In Actions
+====================================================================================================================================================================================================
 
 **You can download it on the [JetBrains plugin page].** or
 [Download Latest 1.6.18 from this repo]
@@ -15,7 +15,7 @@ distractions and keystrokes.
 
 [TOC]: # " "
 
-- [Multi-Caret Clipboard Content](#multi-caret-clipboard-content)
+- [Shared Multi-Caret Clipboard Content](#shared-multi-caret-clipboard-content)
 - [Auto Line Selections](#auto-line-selections)
 - [Smart Paste](#smart-paste)
 - [Caret Search/Spawn](#caret-searchspawn)
@@ -25,10 +25,10 @@ distractions and keystrokes.
 - [Highlight Words](#highlight-words)
 
 
-### Multi-Caret Clipboard Content
+### Shared Multi-Caret Clipboard Content
 
-Multi-caret clipboard content is shared between IDE instances so you can copy in one IDE and
-paste with caret information intact in another IDE. 
+Multi-caret clipboard content can be shared between IDE instances so you can copy in one IDE and
+paste in another IDE, with caret information intact.
 
 ### Auto Line Selections
 
@@ -96,16 +96,16 @@ your OS, under Tools > Missing In Actions in the Extras tab:
 
 ![Tools Settings Extras](../raw/master/assets/images/ToolsSettings_CaretAttributes.png)
 
-In the examples below start position carets are in ![Word_RED](img/Word_RED.png) and
-matched position in ![Word_BLUE](img/Word_BLUE.png), while normal mode carets are **BLACK**
-with the primary caret being thicker.
+In the examples below start position carets are in ![Word_RED](img/Word_RED.png) and matched
+position in ![Word_BLUE](img/Word_BLUE.png), while normal mode carets are **BLACK** with the
+primary caret being thicker.
 
 Starting with these carets:
 
 ![Caret_search](img/Caret_search.png)
 
-Use the search forward button ![Forward Search](../raw/master/resources/icons/Forward_search.png)
-to get:
+Use the search forward button
+![Forward Search](../raw/master/resources/icons/Forward_search.png) to get:
 
 ![Caret_search_1](img/Caret_search_1.png)
 
@@ -191,8 +191,8 @@ This feature was created to help with major name refactoring on a project with c
 MySQL database, Scala/Play/Slick middleware and React JavaScript front end. The renaming
 affected 130+ "names" across 70+ tables and 300+ files. In most cases the name changes needed to
 be analyzed before making the decision whether the change applied. Having a multi-string list
-with location highlights in files made the effort manageable and verifiable, allowing
-completion in about two weeks.
+with location highlights in files made the effort manageable and verifiable, allowing completion
+in about two weeks.
 
 ![Batch_Replace.png](../raw/master/assets/images/Batch_Replace.png)
 
@@ -230,13 +230,13 @@ If the preset already exists it will be overwritten, if it does not it will be c
 
 ![Toolbar_buttons](img/Toolbar_buttons.png)
 
-* ![Toolbar_button_sort_up](img/Toolbar_button_sort_up.png) - sort lines ascending, sorts all three
-  text panes based on the strings in the pane for which the sort button was clicked. Case
-  sensitivity of the sort is selected by the current state of the `Case` checkbox.
-
-* ![Toolbar_button_sort_down](img/Toolbar_button_sort_down.png) - sort lines descending, sorts all
+* ![Toolbar_button_sort_up](img/Toolbar_button_sort_up.png) - sort lines ascending, sorts all
   three text panes based on the strings in the pane for which the sort button was clicked. Case
   sensitivity of the sort is selected by the current state of the `Case` checkbox.
+
+* ![Toolbar_button_sort_down](img/Toolbar_button_sort_down.png) - sort lines descending, sorts
+  all three text panes based on the strings in the pane for which the sort button was clicked.
+  Case sensitivity of the sort is selected by the current state of the `Case` checkbox.
 
 * ![Toolbar_button_tandem_edit_off](img/Toolbar_button_tandem_edit_off.png) /
   ![Toolbar_button_tandem_edit_on](img/Toolbar_button_tandem_edit_on.png) - toggle tandem edit
