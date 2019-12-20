@@ -1,8 +1,7 @@
 <img src="https://github.com/vsch/MissingInActions/raw/master/resources/icons/png/Mia_logo@2x.png" height="32" width="54" border="0" align="absmiddle" style="padding-bottom:5px">Missing In Actions
 ====================================================================================================================================================================================================
 
-**You can download it on the [JetBrains plugin page].** or
-[Download Latest 1.6.18 from this repo]
+**You can download it on the [JetBrains plugin page].**
 
 IntelliJ development tools are the best of breed when it comes to language support, refactoring
 and the rest of intelligent language features but I find they suffer in their text editing
@@ -291,15 +290,15 @@ To see which constants are not part of the `BOUNDARY_FLAGS` constant, select the
 
 ![Highlight_word_1](img/Highlight_word_1.png)
 
-and click ![](../raw/master/resources/icons/Add_word_highlight.png) to have them light up in all
+and click ![](../raw/master/resources/icons/png/Add_word_highlight.png) to have them light up in all
 files and projects.
 
 ![Highlight_word_2](img/Highlight_word_2.png)
 
 You can also use the highlighted words to keep
-![Keep Word Highlighted Carets](../raw/master/resources/icons/Keep_word_highlighted_carets.png)
+![Keep Word Highlighted Carets](../raw/master/resources/icons/png/Keep_word_highlighted_carets.png)
 carets whose selection is a highlighted word or to remove
-![Remove Word Highlighted Carets](../raw/master/resources/icons/Remove_word_highlighted_carets.png)
+![Remove Word Highlighted Carets](../raw/master/resources/icons/png/Remove_word_highlighted_carets.png)
 carets whose selection is a highlighted word. These actions allow you to quickly adjust your
 multi-caret selection for copying or editing:
 
@@ -308,13 +307,13 @@ Select all identifiers:
 ![Highlight_word_3](img/Highlight_word_3.png)
 
 Remove
-![Remove Word Highlighted Carets](../raw/master/resources/icons/Remove_word_highlighted_carets.png)
+![Remove Word Highlighted Carets](../raw/master/resources/icons/png/Remove_word_highlighted_carets.png)
 ones that select highlighted word to get the difference:
 
 ![Highlight_word_4](img/Highlight_word_4.png)
 
 Or keep
-![Keep Word Highlighted Carets](../raw/master/resources/icons/Keep_word_highlighted_carets.png)
+![Keep Word Highlighted Carets](../raw/master/resources/icons/png/Keep_word_highlighted_carets.png)
 ones that select highlighted word to get the intersection:
 
 ![Highlight_word_5](img/Highlight_word_5.png)
@@ -341,6 +340,5 @@ then previously highlighted word example will look like this:
 
 ![Highlight_word_8](img/Highlight_word_8.png)
 
-[Download Latest 1.6.18 from this repo]: ../blob/master/dist/MissingInActions.1.6.18.zip
 [JetBrains plugin page]: https://plugins.jetbrains.com/plugin/9257-missing-in-actions
 
