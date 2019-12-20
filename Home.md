@@ -104,7 +104,7 @@ Starting with these carets:
 ![Caret_search](img/Caret_search.png)
 
 Use the search forward button
-![Forward Search](../raw/master/resources/icons/Forward_search.png) to get:
+![Forward Search](../raw/master/resources/icons/png/Forward_search.png) to get:
 
 ![Caret_search_1](img/Caret_search_1.png)
 
@@ -113,7 +113,7 @@ Or start with these carets:
 ![Caret_search_2](img/Caret_search_2.png)
 
 And use the search backwards button
-![Backward Search](../raw/master/resources/icons/Backward_search.png)
+![Backward Search](../raw/master/resources/icons/png/Backward_search.png)
 
 To get the unexciting:
 
@@ -126,7 +126,7 @@ interesting result:
 
 As you can see the "matched" carets are now at the end of the last `caret` word on each line.
 You can start typing or invoke a non-movement action to keep the matched carets or click the
-![Accept Search](../raw/master/resources/icons/Accept_search.png) button to get the same effect
+![Accept Search](../raw/master/resources/icons/png/Accept_search.png) button to get the same effect
 without invoking any actions:
 
 ![Caret_search_5](img/Caret_search_5.png)
@@ -137,7 +137,7 @@ This means that the search will look for `caret` that also does not end on a wor
 
 You can also modify the search criteria and search direction through the `Search Carets Options`
 action or the toolbar button
-![Icons Search Options](../raw/master/resources/icons/Search_options.png) to open a dialog which
+![Icons Search Options](../raw/master/resources/icons/png/Search_options.png) to open a dialog which
 has a preview of the carets and text from the file and shows results of changes you make.
 
 ![Caret Search Options](../raw/master/assets/images/CaretSearch_Options.png)
@@ -171,12 +171,12 @@ to the wrong text. Since both of these blocks of code look the same it is very e
 modifying the copy, then scroll to another place in the code for reference or to gather more
 code only to return to the original part of the code and start applying modifications.
 
-Use ![Add Isolated Lines](../raw/master/resources/icons/Add_isolated_lines.png) button on the
+Use ![Add Isolated Lines](../raw/master/resources/icons/png/Add_isolated_lines.png) button on the
 copied text so that it stands out from the rest of the file. You can always add to isolated
 lines using the same button or remove some isolated lines by using
-![Remove Isolated Lines](../raw/master/resources/icons/Remove_isolated_lines.png) or temporarily
+![Remove Isolated Lines](../raw/master/resources/icons/png/Remove_isolated_lines.png) or temporarily
 toggle this mode without loosing isolated line information using
-![](../raw/master/resources/icons/Toggle_isolated_mode.png)
+![](../raw/master/resources/icons/png/Toggle_isolated_mode.png)
 
 ![Isolated Lines](../raw/master/assets/images/Isolated_Lines.png)
 
