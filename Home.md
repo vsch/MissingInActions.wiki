@@ -1,4 +1,4 @@
-<img src="https://github.com/vsch/MissingInActions/raw/master/resources/icons/png/Mia_logo@2x.png" height="32" width="54" border="0" align="absmiddle" style="padding-bottom:5px">Missing In Actions
+<img src="https://github.com/vsch/MissingInActions/raw/master/resources/icons/png/Mia_logo%402x.png" height="32" width="54" border="0" align="absmiddle" style="padding-bottom:5px">Missing In Actions
 ====================================================================================================================================================================================================
 
 **You can download it on the [JetBrains plugin page].**
@@ -18,9 +18,13 @@ distractions and keystrokes.
 - [Auto Line Selections](#auto-line-selections)
 - [Smart Paste](#smart-paste)
 - [Caret Search/Spawn](#caret-searchspawn)
+  - [When applied to single caret](#when-applied-to-single-caret)
+  - [When applied to multiple carets](#when-applied-to-multiple-carets)
 - [Enhanced Paste from History](#enhanced-paste-from-history)
 - [Line Isolation mode](#line-isolation-mode)
 - [Batch Search/Replace Tool Window](#batch-searchreplace-tool-window)
+  - [Panel Toolbar Buttons](#panel-toolbar-buttons)
+  - [Managing Presets](#managing-presets)
 - [Highlight Words](#highlight-words)
 
 
